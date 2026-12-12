@@ -79,10 +79,7 @@ header::before {
 }
 
 header h1 {
-    position: relative;
-    z-index: 2;
-
-    font-family: "Space Grotesk", sans-serif;
+    font-family: "Space Grotesk", sans-serif !important;
 
     font-size: 4rem;
     font-weight: 700;
@@ -91,10 +88,10 @@ header h1 {
 
     color: white;
 
-    margin-bottom: 15px;
-
     text-shadow:
-        0 0 20px rgba(59,130,246,.4);
+        0 0 30px rgba(59,130,246,.5);
+
+    margin-bottom: 15px;
 }
 
 header p {
