@@ -79,7 +79,7 @@ header::before {
 }
 
 header h1 {
-    font-family: "Space Grotesk", sans-serif !important;
+    font-family: "JetBrains Mono", monospace !important;
 
     font-size: 4rem;
     font-weight: 700;
