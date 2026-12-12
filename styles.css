@@ -307,22 +307,26 @@ footer {
 }
 
 .terminal-line::after {
-    content: "";
-    display: inline-block;
-    width: 10px;
-    height: 1.2em;
-    background: #22c55e;
-    margin-left: 4px;
-    vertical-align: middle;
-    animation: blink 1s infinite;
+    content: "▋";
+    color: #22c55e;
+    margin-left: 2px;
+    animation: terminalBlink 1s infinite;
 }
 
-@keyframes blink {
-    0%, 50% {
+@keyframes terminalBlink {
+    0% {
         opacity: 1;
     }
 
-    50.01%, 100% {
+    49% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
         opacity: 0;
     }
 }
