@@ -302,8 +302,19 @@ footer {
 
 .terminal-line {
     color: #22c55e;
-    font-family: Consolas, monospace;
+    font-family: "JetBrains Mono", Consolas, monospace;
     margin-bottom: 15px;
+}
+
+.terminal-line::after {
+    content: "";
+    display: inline-block;
+    width: 10px;
+    height: 1.2em;
+    background: #22c55e;
+    margin-left: 4px;
+    vertical-align: middle;
+    animation: blink 1s steps(1) infinite;
 }
 
 .hero-subtitle {
